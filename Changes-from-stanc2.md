@@ -12,3 +12,6 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 
 ### [Parse error in if-else](https://github.com/stan-dev/stan/issues/2697)
 
+### Stanc gives run-time errors when using function names (e.g. add) corresponding to operators (e.g. +), for certain signatures
+(This could either be a Stan Math error or a Stanc error.)
+
