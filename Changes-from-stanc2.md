@@ -3,3 +3,12 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 ### [Target is a reserved variable name](https://github.com/stan-dev/stan/issues/2679)
 
 ### [Printing without a semi-colon is not allowed](https://github.com/stan-dev/stan/issues/2680)
+
+### [Function arguments should not be allowed to shadow](https://github.com/stan-dev/stan/issues/2690)
+
+### [ODE solver type checking was wrong](https://github.com/stan-dev/stan/issues/2691)
+
+###[Non-returning function calls should be followed by a semi-colon](https://github.com/stan-dev/stan/issues/2695)
+
+###[Parse error in if-else](https://github.com/stan-dev/stan/issues/2697)
+
