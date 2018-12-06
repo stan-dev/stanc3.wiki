@@ -8,7 +8,7 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 
 ### [ODE solver type checking was wrong](https://github.com/stan-dev/stan/issues/2691)
 
-###[Non-returning function calls should be followed by a semi-colon](https://github.com/stan-dev/stan/issues/2695)
+### [Non-returning function calls should be followed by a semi-colon](https://github.com/stan-dev/stan/issues/2695)
 
-###[Parse error in if-else](https://github.com/stan-dev/stan/issues/2697)
+### [Parse error in if-else](https://github.com/stan-dev/stan/issues/2697)
 
