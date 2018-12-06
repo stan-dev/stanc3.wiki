@@ -1,0 +1,1 @@
+In the process of implementing stanc3, several bugs were found in stanc2 and were fixed in stanc3. We record these here.
