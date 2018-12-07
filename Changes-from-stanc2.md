@@ -15,5 +15,5 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 ### Stanc gives run-time errors when using function names (e.g. add) corresponding to operators (e.g. +), for certain signatures
 (This could either be a Stan Math error or a Stanc error.)
 
-### [Variable declarations and statements can be mixed] (https://github.com/stan-dev/stan/issues/2610)
+### [Variable declarations and statements can be mixed](https://github.com/stan-dev/stan/issues/2610)
 
