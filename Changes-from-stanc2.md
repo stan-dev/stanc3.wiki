@@ -37,3 +37,5 @@ see also [this issue](https://github.com/stan-dev/stan/issues/2523)
 ### [Better error message for program block names which contain typos](https://github.com/stan-dev/stan/issues/2367)
 
 ### [Improved line numbers in if/then errors](https://github.com/stan-dev/stan/issues/1990)
+
+### [Fixed Windows/Unit line ending problems in error message locations](https://github.com/stan-dev/stan/issues/1416)
