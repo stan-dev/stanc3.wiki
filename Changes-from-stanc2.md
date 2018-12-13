@@ -31,3 +31,5 @@ see also [this issue](https://github.com/stan-dev/stan/issues/2523)
 ### [Parser flags use of _lxxf suffix on built-in functions in sampling statements](https://github.com/stan-dev/stan/issues/2595)
 
 ### [We disallow transpose operator on scalars](https://github.com/stan-dev/stan/issues/2594)
+
+### [Throw informative error on non-ascii characters and other lexing errors](https://github.com/stan-dev/stan/issues/2485)
