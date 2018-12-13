@@ -39,3 +39,5 @@ see also [this issue](https://github.com/stan-dev/stan/issues/2523)
 ### [Improved line numbers in if/then errors](https://github.com/stan-dev/stan/issues/1990)
 
 ### [Fixed Windows/Unit line ending problems in error message locations](https://github.com/stan-dev/stan/issues/1416)
+
+### [Parser promotes int to double when self-multiplying or self-dividing a vector ](https://github.com/stan-dev/stan/issues/2613)
