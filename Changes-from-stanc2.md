@@ -16,6 +16,7 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 (This could either be a Stan Math error or a Stanc error.)
 
 ### [Variable declarations and statements can be mixed](https://github.com/stan-dev/stan/issues/2610)
+see also [this issue](https://github.com/stan-dev/stan/issues/2523)
 
 ### [Array constructors work with sampling statements](https://github.com/stan-dev/stan/issues/2710)
 
