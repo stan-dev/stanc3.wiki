@@ -28,3 +28,5 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 ### [Correct error message when same identifier used for both fct name and var name](https://github.com/stan-dev/stan/issues/2621)
 
 ### [Parser flags use of _lxxf suffix on built-in functions in sampling statements](https://github.com/stan-dev/stan/issues/2595)
+
+### [We disallow transpose operator on primitive type variables](https://github.com/stan-dev/stan/issues/2594)
