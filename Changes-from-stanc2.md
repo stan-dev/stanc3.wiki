@@ -21,3 +21,4 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 
 ### [Added pretty printing functionality, exposing a pre-processed version of the Stan program from the compiler](https://github.com/stan-dev/stan/issues/2681)
 
+### [Fixed parser warnings for semicolons in function arguments](https://github.com/stan-dev/stan/issues/2676)
