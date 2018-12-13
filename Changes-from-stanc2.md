@@ -19,3 +19,5 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 
 ### [Array constructors work with sampling statements](https://github.com/stan-dev/stan/issues/2710)
 
+### [Added pretty printing functionality, exposing a pre-processed version of the Stan program from the compiler](https://github.com/stan-dev/stan/issues/2681)
+
