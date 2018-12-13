@@ -35,3 +35,5 @@ see also [this issue](https://github.com/stan-dev/stan/issues/2523)
 ### [Throw informative error on non-ascii characters and other lexing errors](https://github.com/stan-dev/stan/issues/2485)
 
 ### [Better error message for program block names which contain typos](https://github.com/stan-dev/stan/issues/2367)
+
+### [Improved line numbers in if/then errors](https://github.com/stan-dev/stan/issues/1990)
