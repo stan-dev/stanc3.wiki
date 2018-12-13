@@ -26,3 +26,5 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 ### [Parser points to the name of non-existent functions rather than the end of the line](https://github.com/stan-dev/stan/issues/2637)
 
 ### [Correct error message when same identifier used for both fct name and var name](https://github.com/stan-dev/stan/issues/2621)
+
+### [Parser flags use of _lxxf suffix on built-in functions in sampling statements](https://github.com/stan-dev/stan/issues/2595)
