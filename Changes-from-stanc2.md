@@ -1,4 +1,4 @@
-In the process of implementing stanc3, several bugs were found in stanc2 and were fixed in stanc3. We record these here.
+In the process of implementing stanc3, several bugs were found in stanc2 and were fixed in stanc3. We record these here. (A general theme is that error messages have changed a lot and should have improved.)
 
 ### [Target is a reserved variable name](https://github.com/stan-dev/stan/issues/2679)
 
@@ -43,3 +43,5 @@ see also [this issue](https://github.com/stan-dev/stan/issues/2523)
 ### [Parser promotes int to double when self-multiplying or self-dividing a vector ](https://github.com/stan-dev/stan/issues/2613)
 
 ### [Better error message on non-existent higher-order function](https://github.com/stan-dev/stan/issues/2578)
+
+### [Better error message when function already defined](https://github.com/stan-dev/stan/issues/2526)
