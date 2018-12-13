@@ -29,4 +29,4 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 
 ### [Parser flags use of _lxxf suffix on built-in functions in sampling statements](https://github.com/stan-dev/stan/issues/2595)
 
-### [We disallow transpose operator on primitive type variables](https://github.com/stan-dev/stan/issues/2594)
+### [We disallow transpose operator on scalars](https://github.com/stan-dev/stan/issues/2594)
