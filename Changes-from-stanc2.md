@@ -45,3 +45,5 @@ see also [this issue](https://github.com/stan-dev/stan/issues/2523)
 ### [Better error message on non-existent higher-order function](https://github.com/stan-dev/stan/issues/2578)
 
 ### [Better error message when function already defined](https://github.com/stan-dev/stan/issues/2526)
+
+### [Errors use Stan syntax (by leveraging pretty printer to render AST properly)](https://github.com/stan-dev/stan/issues/1582)
