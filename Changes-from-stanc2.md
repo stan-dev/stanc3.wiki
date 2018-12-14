@@ -47,3 +47,7 @@ see also [this issue](https://github.com/stan-dev/stan/issues/2523)
 ### [Better error message when function already defined](https://github.com/stan-dev/stan/issues/2526)
 
 ### [Errors use Stan syntax (by leveraging pretty printer to render AST properly)](https://github.com/stan-dev/stan/issues/1582)
+
+### [Keywords are reserved in stanc3](https://github.com/stan-dev/stan/issues/2712)
+
+### [Operator precedence has been fixed to be consistent with the functions reference](https://github.com/stan-dev/stan/issues/2711)
