@@ -52,5 +52,5 @@ see also [this issue](https://github.com/stan-dev/stan/issues/2523)
 
 ### [Operator precedence has been fixed to be consistent with the functions reference](https://github.com/stan-dev/stan/issues/2711)
 
-### Rstanarm has been patched (in test models) to not exploit shadowing/keyword overloading/operator precedence bugs in stanc2 anymore
-By adding underscores to some variable names and adding extra parentheses to make precedence as intended.
+### Rstanarm has been patched (in test models) to not exploit shadowing/keyword overloading/operator precedence/semi-colon bugs in stanc2 anymore
+By adding underscores to some variable names and adding extra parentheses to make precedence as intended and adding semi-colons where they should be.
