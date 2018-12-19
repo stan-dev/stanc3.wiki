@@ -56,3 +56,5 @@ see also [this issue](https://github.com/stan-dev/stan/issues/2523)
 By adding underscores to some variable names and adding extra parentheses to make precedence as intended and adding semi-colons where they should be.
 
 ### [Truncation type checking has been fixed](https://github.com/stan-dev/stan/issues/2715)
+
+### [Recursive includes are allowed (with checking for cycles)](https://github.com/stan-dev/stan/issues/2716)
