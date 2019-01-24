@@ -58,3 +58,5 @@ By adding underscores to some variable names and adding extra parentheses to mak
 ### [Truncation type checking has been fixed](https://github.com/stan-dev/stan/issues/2715)
 
 ### [Recursive includes are allowed (with checking for cycles)](https://github.com/stan-dev/stan/issues/2716)
+
+### [ODE solver signatures were fixed](https://github.com/stan-dev/stan/issues/2731)
