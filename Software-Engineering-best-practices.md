@@ -17,3 +17,5 @@ Quoting from [Sumana Harihareswara's blog post](https://www.harihareswara.net/su
 ### How to write good commit messages
 There are a lot of resources out there, but the most specific and comprehensive is from the PyInstaller project doc, [here](https://pyinstaller.readthedocs.io/en/v3.3.1/development/commit-messages.html#how-to-write-good-commit-messages). [This article](https://thoughtbot.com/blog/5-useful-tips-for-a-better-commit-message) is much shorter and just has 5 tips, the most important one tip headline quoted here:
 > Answer the following questions: 1. Why is this change necessary? 2.How does it address the issue? 3.What side effects does this change have?
+
+Zulip's page on [Commit Discpline](https://zulip.readthedocs.io/en/latest/contributing/version-control.html#commit-discipline) is also excellent and recommends splitting commits into atomic chunks that pass tests and represent a single idea.
