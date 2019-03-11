@@ -21,3 +21,16 @@ There are a lot of resources out there, but the most specific and comprehensive 
 3. What side effects does this change have?
 
 Zulip's page on [Commit Discpline](https://zulip.readthedocs.io/en/latest/contributing/version-control.html#commit-discipline) is also excellent and recommends splitting commits into atomic chunks that pass tests and represent a single idea, though this can be difficult and not worth it at times.
+
+## Guidelines from other projects
+Many of these from the [isocpp Philosophy section](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-philosophy) apply broadly to software engineering projects, specifically 
+* [Express ideas directly in code](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rp-direct)
+* [Express intent](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rp-what)
+* Ideally, a program should be statically type safe
+* Prefer compile-time checking to run-time checking
+* What cannot be checked at compile time should be checkable at run time
+* Catch run-time errors early
+* Prefer immutable data to mutable data
+* Encapsulate messy constructs, rather than spreading through the code
+* Use supporting tools as appropriate
+* Use support libraries as appropriate
