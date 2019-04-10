@@ -1,7 +1,7 @@
 This page contains resources for thinking about code-as-artifact and general software engineering practices that are not taught in university or much outside the tech industry.
 
 # Audience
-The primary audience for computer code is human, full stop. Imagine you are writing very detailed instructions to an acquaintance. This perspective guides all that follows 
+The primary audience for computer code is human, full stop. Imagine you are writing very detailed instructions to an acquaintance. This perspective guides all that follows.
 
 ## Naming
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">Of all the technical debt you can incur, the worst in my experience is bad names -- for database columns, variables, functions, etc. Fix those IMMEDIATELY before they metastasize all over your codebase and become extremely painful to fix later.. and they always do.</p>&mdash; Jeff Atwood (@codinghorror) <a href="https://twitter.com/codinghorror/status/1115890829405638657?ref_src=twsrc%5Etfw">April 10, 2019</a></blockquote>
