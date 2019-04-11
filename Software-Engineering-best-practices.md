@@ -29,6 +29,7 @@ There are a lot of resources out there, but the most specific and comprehensive 
 Zulip's page on [Commit Discpline](https://zulip.readthedocs.io/en/latest/contributing/version-control.html#commit-discipline) is also excellent and recommends splitting commits into atomic chunks that pass tests and represent a single idea, though this can be difficult and not worth it at times.
 
 ## Guidelines from other projects
+### C++ 
 Many of these from the [isocpp Philosophy section](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#S-philosophy) apply broadly to software engineering projects, specifically 
 * [Express ideas directly in code](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rp-direct)
 * [Express intent](http://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rp-what)
@@ -40,3 +41,6 @@ Many of these from the [isocpp Philosophy section](http://isocpp.github.io/CppCo
 * Encapsulate messy constructs, rather than spreading through the code
 * Use supporting tools as appropriate
 * Use support libraries as appropriate
+
+### Ted Kaminski's (no relation) blog
+Tons of great articles on all of these topics: https://www.tedinski.com/book/#get-started
