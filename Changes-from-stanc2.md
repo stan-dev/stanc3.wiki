@@ -105,3 +105,6 @@ Currently, includes of more than 1 level deep are ignored. This seems impractica
 
 ### [ODE solver signatures were fixed](https://github.com/stan-dev/stan/issues/2731)
 Some inputs to the ODE-solvers pass the Stan type check and fail on C++ compilation. Data only argument status is not propagated correctly through function calls.
+
+### [_log, _lpmf, _lpdf bug in ~-statements is fixed](https://github.com/stan-dev/stan/issues/2801)
+Users need to write `y ~ normal(0, 1)` now instead of `y ~ normal_lpdf(0, 1)`.
