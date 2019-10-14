@@ -110,3 +110,4 @@ Some inputs to the ODE-solvers pass the Stan type check and fail on C++ compilat
 Users need to write `y ~ normal(0, 1)` now instead of `y ~ normal_lpdf(0, 1)`.
 
 ### [Stan 2 didn't always require `data` annotations on function arguments](https://github.com/stan-dev/stanc3/issues/336)
+Previously you could write a user-defined function that called something like an ODE solver with a function argument that happened to be data without annotating that the function argument *needed* to be data. Now our typechecker prevents that.
