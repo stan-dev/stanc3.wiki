@@ -108,3 +108,5 @@ Some inputs to the ODE-solvers pass the Stan type check and fail on C++ compilat
 
 ### [_log, _lpmf, _lpdf bug in ~-statements is fixed](https://github.com/stan-dev/stan/issues/2801)
 Users need to write `y ~ normal(0, 1)` now instead of `y ~ normal_lpdf(0, 1)`.
+
+### [Stan 2 didn't always require `data` annotations on function arguments](https://github.com/stan-dev/stanc3/issues/336)
