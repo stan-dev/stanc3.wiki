@@ -11,6 +11,7 @@ We have intentionally disallowed shadowing (masking) of variable names from an o
 
 ### [ODE solver type checking was wrong](https://github.com/stan-dev/stan/issues/2691)
 There is an inconsistency between the data only restrictions for the arguments to the ODE integrators between what is described in the manual and what is actually implemented in Stan.
+EDIT (wds15): The issue talks about the 3rd and 4th argument being required to be data. These are the initial time and the time-vector. These are allowed to be `var` as of Stan 2.19 (I think). It looks like stanc3 is doing the right thing and allowing a `var` for these arguments as it should be.
 
 ### [Non-returning function calls should be followed by a semi-colon](https://github.com/stan-dev/stan/issues/2695)
 Currently, non-returning function calls without semi-colon are allowed as statements. This seems like a bug in the parser.
