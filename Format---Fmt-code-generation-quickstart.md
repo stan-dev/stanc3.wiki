@@ -30,5 +30,10 @@ First, we should note that we've got the `Fmt` module opened sometimes, which is
 * `%a` this is the core of Ocaml's Format system (which Fmt is a wrapper for). This is the compositional format string. So if you're familiar with C style printf, you know that `%d` will require one integer argument to follow. OCaml Format also allows %d and %s and all of those from C, but it adds %a, and %a breaks the pattern as it requires *two* arguments to follow it. The first of those will be itself another formatter (hence the composition) and then the second will be the argument to it. Here, those are `(list ~sep:comma string)` and `templates` (just a variable here, containing a list of strings).
 * `>` here is just the string ">"
 * `@ ` here is a "space break" - just outputs a break that will be a space long but could also lead to cutting over to the next line in e.g. an `hov` box. There are a bunch of other breaks you can make that start with `@` - you may also see `@,` or `@;`. See the Format library doc for more info.
-* `(list ~sep:comma string)` This constructs a formatter using the `Fmt` API. `Fmt.list` here takes a separator argument and another formatter to compose a formatter that operates over lists of the underlying formatter, separated whatever formatter you pass into `sep`. `~sep` is the syntax for named arguments in ocaml, this one is named `sep`. `comma` is a built-in Fmt formatter that just prints a ",@ " no matter what is passed in. So the parenthesized expression expects a format output ("ppf") and a list of strings, and it will comma separate them. 
+* `(list ~sep:comma string)` This constructs a formatter using the `Fmt` API. 
+  - `Fmt.list` here takes a separator argument and another formatter to compose a formatter that operates over lists of the underlying formatter, separated whatever formatter you pass into `sep`. 
+  - `~sep` is the syntax for named arguments in ocaml, this one is named `sep`. 
+  - `comma` is a built-in Fmt formatter that just prints a ",@ " no matter what is passed in. 
+  - `string` is a Fmt builtin and, given a format output and a string, outputs the string. It's probably the simplest possible formatter.
+So the parenthesized expression expects a format output ("ppf") and a list of strings, and it will comma separate them. 
 * `templates` - just a variable containing a list of strings.
