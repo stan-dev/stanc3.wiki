@@ -44,3 +44,6 @@ Many of these from the [isocpp Philosophy section](http://isocpp.github.io/CppCo
 
 ### Ted Kaminski's (no relation) blog
 Tons of great articles on all of these topics: https://www.tedinski.com/book/#get-started
+
+### Misc other writing on software engineering
+* [Goodbye, clean code](https://overreacted.io/goodbye-clean-code/)
