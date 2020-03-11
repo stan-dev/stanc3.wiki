@@ -8,10 +8,10 @@ Each rule in parser.messages indicates the error state it corresponds to by spec
 
 # Typical process
 
-1.  Find the existing error message for the parser error in question by:
-A.  Searching the message file for the current error message test,
-B.  Compiling a stan program which throws the error message with the `--debug-parse` flag, then search for the error state number
-C.  Add a new rule to parser.messages corresponding to *any* stack of tokens which could trigger the error you're interested in, then let Menhir tell you the line number of the existing rule the new rule collides with
+1.  Find the existing error message for the parser error in question by either:
+    * Searching the message file for the current error message test,
+    * Compiling a stan program which throws the error message with the `--debug-parse` flag, then search for the error state number
+    * Add a new rule to parser.messages corresponding to *any* stack of tokens which could trigger the error you're interested in, then let Menhir tell you the line number of the existing rule the new rule collides with
 2.  Update the message of the existing rule
 
 
