@@ -3,13 +3,6 @@ In the process of implementing stanc3, several bugs were found in stanc2 and wer
 ### [Target is a reserved variable name](https://github.com/stan-dev/stan/issues/2679)
 Given its central role in the language, target should be a reserved keyword and should not be free to use as a variable.
 
-### Additional reserved keywords
-The following are now reserved keywords and can no longer be used as variable names:
-- `lower`
-- `upper`
-- `offset`
-- `multiplier`
-
 ### [Printing without a semi-colon is not allowed](https://github.com/stan-dev/stan/issues/2680)
 We should require that the user write a semi-colon after a print-statement, just like after any other statement.
 
