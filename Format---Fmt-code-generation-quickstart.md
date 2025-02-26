@@ -1,6 +1,11 @@
 # Overview 
-We make extensive use of the Format[0] module via the Fmt[1] API.
-As such, you'll need to understand the `%a` and `@ ` notation from [0], especially
+The pretty-printer and final stage of C++ code generation make extensive 
+use of the Format[0] module via the Fmt[1] API. Note that it is no longer the case where
+understanding this code is necessary to contribute to C++ code generation if what
+you are generating can already be expressed with the types in the `Cpp` IR.
+
+
+To work on these, you'll need to understand the `%a` and `@ ` notation from [0], especially
 the section headed "Formatted pretty-printing." Then, we use functions like
 `pf` and `strf` from the Fmt library[1]. On top of that, the `@` pretty-printing
 specifiers all actually correspond 1-to-1 with commands like `open_box` from
